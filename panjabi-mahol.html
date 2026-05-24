@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panjabi Mahol – Premium Ethnic Wear, Amta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Cinzel:wght@400;600;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --saffron: #E8731A;
+    --gold: #C9943A;
+    --gold-light: #F0C060;
+    --burgundy: #6B1A2A;
+    --deep: #1A0A05;
+    --cream: #FAF3E8;
+    --cream2: #F5E6CC;
+    --ivory: #FEFAF4;
+    --text: #2C1A0E;
+    --muted: #7A5C3A;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Nunito Sans', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ─── ORNAMENTAL DIVIDER ─── */
+  .ornament {
+    text-align: center;
+    color: var(--gold);
+    font-size: 1.4rem;
+    letter-spacing: 0.5rem;
+    opacity: 0.7;
+    margin: 0.5rem 0;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 3rem;
+    background: rgba(26,10,5,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(201,148,58,0.3);
+    transition: padding 0.3s;
+  }
+  nav.scrolled { padding: 0.6rem 3rem; }
+  .nav-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    color: var(--gold-light);
+    letter-spacing: 0.15rem;
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--saffron); }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: var(--cream2);
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    opacity: 0.85;
+    transition: color 0.2s, opacity 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); opacity: 1; }
+  .nav-cta {
+    background: var(--saffron);
+    color: #fff !important;
+    padding: 0.45rem 1.2rem !important;
+    border-radius: 2px;
+    opacity: 1 !important;
+  }
+  .nav-cta:hover { background: var(--gold) !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+  .hamburger span { width: 24px; height: 2px; background: var(--gold-light); display: block; }
+
+  /* ─── HERO ─── */
+  #hero {
+    min-height: 100vh;
+    background: var(--deep);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .hero-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% 40%, rgba(232,115,26,0.18) 0%, transparent 70%),
+      repeating-linear-gradient(45deg, transparent, transparent 30px, rgba(201,148,58,0.04) 30px, rgba(201,148,58,0.04) 31px),
+      repeating-linear-gradient(-45deg, transparent, transparent 30px, rgba(201,148,58,0.04) 30px, rgba(201,148,58,0.04) 31px);
+  }
+  /* Mandala-like decorative rings */
+  .hero-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(201,148,58,0.15);
+    animation: slowSpin 40s linear infinite;
+  }
+  .hero-ring:nth-child(1) { width: 700px; height: 700px; top: 50%; left: 50%; transform: translate(-50%,-50%); }
+  .hero-ring:nth-child(2) { width: 500px; height: 500px; top: 50%; left: 50%; transform: translate(-50%,-50%); border-color: rgba(232,115,26,0.12); animation-duration: 30s; animation-direction: reverse; }
+  .hero-ring:nth-child(3) { width: 340px; height: 340px; top: 50%; left: 50%; transform: translate(-50%,-50%); animation-duration: 20s; }
+  @keyframes slowSpin { to { transform: translate(-50%,-50%) rotate(360deg); } }
+
+  .hero-content {
+    position: relative;
+    text-align: center;
+    padding: 2rem;
+    animation: heroReveal 1.2s ease both;
+  }
+  @keyframes heroReveal { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+  .hero-tag {
+    font-size: 0.7rem;
+    letter-spacing: 0.4rem;
+    text-transform: uppercase;
+    color: var(--saffron);
+    font-weight: 600;
+    margin-bottom: 1.2rem;
+    animation: heroReveal 1.2s 0.2s ease both;
+  }
+  .hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(3rem, 8vw, 6.5rem);
+    color: var(--cream);
+    line-height: 1;
+    font-weight: 700;
+    animation: heroReveal 1.2s 0.3s ease both;
+  }
+  .hero-title span {
+    display: block;
+    color: var(--gold-light);
+    font-size: 0.45em;
+    font-weight: 400;
+    letter-spacing: 0.3rem;
+    margin-top: 0.3rem;
+  }
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    color: var(--cream2);
+    margin-top: 1.5rem;
+    opacity: 0.75;
+    font-style: italic;
+    animation: heroReveal 1.2s 0.5s ease both;
+  }
+  .hero-btns {
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: heroReveal 1.2s 0.7s ease both;
+  }
+  .btn-primary {
+    background: var(--saffron);
+    color: #fff;
+    padding: 0.85rem 2.2rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.25s, transform 0.2s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--gold); transform: translateY(-2px); }
+  .btn-outline {
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    padding: 0.85rem 2.2rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.25s, color 0.25s, transform 0.2s;
+    display: inline-block;
+  }
+  .btn-outline:hover { background: rgba(201,148,58,0.15); transform: translateY(-2px); }
+  .hero-scroll {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--muted);
+    font-size: 0.65rem;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    animation: heroReveal 1.2s 1.2s ease both;
+  }
+  .scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollPulse 2s infinite;
+  }
+  @keyframes scrollPulse { 0%,100%{opacity:0.4} 50%{opacity:1} }
+
+  /* ─── SECTION BASE ─── */
+  section { padding: 6rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .section-header { text-align: center; margin-bottom: 3.5rem; }
+  .section-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.4rem;
+    text-transform: uppercase;
+    color: var(--saffron);
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+  }
+  .section-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    color: var(--burgundy);
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .section-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    color: var(--muted);
+    margin-top: 0.8rem;
+    font-style: italic;
+  }
+
+  /* ─── MARQUEE STRIP ─── */
+  .marquee-strip {
+    background: var(--burgundy);
+    padding: 0.75rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee-inner {
+    display: inline-flex;
+    gap: 3rem;
+    animation: marquee 25s linear infinite;
+  }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  .marquee-item {
+    font-size: 0.7rem;
+    letter-spacing: 0.25rem;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    font-weight: 600;
+  }
+  .marquee-item::before { content: '✦'; margin-right: 1.5rem; color: var(--saffron); }
+
+  /* ─── ABOUT ─── */
+  #about { background: var(--cream); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .about-visual {
+    position: relative;
+  }
+  .about-img-box {
+    background: linear-gradient(135deg, var(--burgundy) 0%, var(--deep) 100%);
+    border-radius: 4px;
+    padding: 3rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .about-img-box::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(201,148,58,0.05) 20px, rgba(201,148,58,0.05) 21px);
+  }
+  .about-big-text {
+    font-family: 'Cinzel', serif;
+    font-size: 5rem;
+    color: rgba(201,148,58,0.15);
+    line-height: 1;
+    position: relative;
+  }
+  .about-icon-row {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.5rem;
+    position: relative;
+  }
+  .about-icon {
+    background: rgba(201,148,58,0.15);
+    border: 1px solid rgba(201,148,58,0.3);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+  }
+  .about-badge {
+    position: absolute;
+    bottom: -1.5rem;
+    right: -1.5rem;
+    background: var(--saffron);
+    color: #fff;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.1;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(232,115,26,0.4);
+  }
+  .about-badge small { font-size: 0.5rem; letter-spacing: 0.1rem; font-family: 'Nunito Sans', sans-serif; }
+  .about-text h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--burgundy);
+    margin-bottom: 1rem;
+  }
+  .about-text p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+  }
+  .about-stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+  }
+  .stat { text-align: center; }
+  .stat-num {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--saffron);
+    font-weight: 700;
+    line-height: 1;
+  }
+  .stat-label { font-size: 0.7rem; letter-spacing: 0.15rem; text-transform: uppercase; color: var(--muted); margin-top: 0.2rem; }
+
+  /* ─── COLLECTIONS ─── */
+  #collections { background: var(--ivory); }
+  .collections-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .collection-card {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: pointer;
+    group: true;
+  }
+  .card-visual {
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+  }
+  .card-bg {
+    position: absolute; inset: 0;
+    transition: transform 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .collection-card:hover .card-bg { transform: scale(1.05); }
+  .card-pattern {
+    position: absolute; inset: 0;
+    opacity: 0.08;
+    background-image:
+      repeating-linear-gradient(30deg, transparent, transparent 10px, rgba(255,255,255,0.1) 10px, rgba(255,255,255,0.1) 11px),
+      repeating-linear-gradient(-30deg, transparent, transparent 10px, rgba(255,255,255,0.1) 10px, rgba(255,255,255,0.1) 11px);
+  }
+  .card-icon { font-size: 4rem; position: relative; z-index: 2; opacity: 0.7; }
+  .card-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(26,10,5,0.85) 0%, transparent 50%);
+    z-index: 3;
+  }
+  .card-info {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 1.5rem;
+    z-index: 4;
+    color: #fff;
+  }
+  .card-tag { font-size: 0.6rem; letter-spacing: 0.3rem; text-transform: uppercase; color: var(--gold-light); margin-bottom: 0.3rem; }
+  .card-title { font-family: 'Cinzel', serif; font-size: 1.2rem; font-weight: 600; }
+  .card-desc { font-size: 0.8rem; color: rgba(255,255,255,0.7); margin-top: 0.3rem; line-height: 1.4; }
+
+  /* featured card */
+  .collection-card.featured .card-visual { height: 100%; min-height: 320px; }
+  .collections-grid.featured-layout {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 1.5rem;
+  }
+  .collections-grid.featured-layout .collection-card:first-child {
+    grid-row: span 2;
+  }
+  .collections-grid.featured-layout .collection-card:first-child .card-visual {
+    height: 660px;
+  }
+
+  /* color themes for cards */
+  .card-bg.saffron-theme { background: linear-gradient(135deg, #8B3A0A, #C85E1A); }
+  .card-bg.royal-theme { background: linear-gradient(135deg, #1A2B5A, #2D4A8A); }
+  .card-bg.silk-theme { background: linear-gradient(135deg, #4A1A3A, #7A2D5A); }
+  .card-bg.gold-theme { background: linear-gradient(135deg, #4A3800, #8A6800); }
+  .card-bg.green-theme { background: linear-gradient(135deg, #0A3A1A, #1A6A2A); }
+
+  /* ─── OFFERS ─── */
+  #offers {
+    background: linear-gradient(135deg, var(--burgundy) 0%, var(--deep) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  #offers::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(201,148,58,0.04) 40px, rgba(201,148,58,0.04) 41px);
+  }
+  #offers .section-title { color: var(--gold-light); }
+  #offers .section-label { color: var(--saffron); }
+  #offers .section-sub { color: rgba(255,255,255,0.5); }
+  .offers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    position: relative;
+  }
+  .offer-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,148,58,0.25);
+    border-radius: 4px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: background 0.3s, transform 0.3s;
+    backdrop-filter: blur(5px);
+  }
+  .offer-card:hover { background: rgba(201,148,58,0.1); transform: translateY(-4px); }
+  .offer-emoji { font-size: 2.5rem; margin-bottom: 1rem; }
+  .offer-title { font-family: 'Cinzel', serif; font-size: 1.1rem; color: var(--gold-light); margin-bottom: 0.5rem; }
+  .offer-desc { font-size: 0.85rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+  .offer-badge {
+    display: inline-block;
+    background: var(--saffron);
+    color: #fff;
+    font-size: 0.65rem;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    margin-top: 1rem;
+    font-weight: 600;
+  }
+
+  /* ─── GALLERY ─── */
+  #gallery { background: var(--cream); }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 180px);
+    gap: 0.75rem;
+  }
+  .gallery-item {
+    border-radius: 3px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+  .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .gallery-item:nth-child(4) { grid-column: span 2; }
+  .gallery-cell {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    transition: transform 0.4s;
+    position: relative;
+  }
+  .gallery-item:hover .gallery-cell { transform: scale(1.06); }
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: rgba(26,10,5,0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+  }
+  .gallery-item:hover .gallery-overlay { background: rgba(26,10,5,0.35); }
+  .gallery-overlay-icon {
+    color: #fff;
+    font-size: 1.5rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .gallery-item:hover .gallery-overlay-icon { opacity: 1; }
+  .insta-banner {
+    margin-top: 2.5rem;
+    text-align: center;
+    background: linear-gradient(135deg, var(--burgundy), #A0345A);
+    border-radius: 4px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .insta-banner p { color: rgba(255,255,255,0.8); font-size: 0.9rem; }
+  .insta-banner strong { color: var(--gold-light); }
+  .insta-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s;
+  }
+  .insta-link:hover { background: rgba(255,255,255,0.25); }
+
+  /* ─── CONTACT ─── */
+  #contact { background: var(--deep); position: relative; overflow: hidden; }
+  #contact::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image: radial-gradient(ellipse 60% 50% at 80% 50%, rgba(201,148,58,0.08) 0%, transparent 70%);
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+    position: relative;
+  }
+  .contact-info h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    color: var(--gold-light);
+    margin-bottom: 1rem;
+  }
+  .contact-info p {
+    color: rgba(255,255,255,0.55);
+    line-height: 1.8;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+  }
+  .contact-detail {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    align-items: flex-start;
+  }
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(201,148,58,0.12);
+    border: 1px solid rgba(201,148,58,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+  .contact-detail-text label {
+    font-size: 0.65rem;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    color: var(--saffron);
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+  .contact-detail-text span {
+    color: rgba(255,255,255,0.8);
+    font-size: 0.9rem;
+  }
+  .contact-detail-text a {
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+  .contact-detail-text a:hover { color: #fff; }
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: #25D366;
+    color: #fff;
+    padding: 0.9rem 2rem;
+    border-radius: 3px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-decoration: none;
+    margin-top: 0.5rem;
+    transition: background 0.2s, transform 0.2s;
+    letter-spacing: 0.05rem;
+  }
+  .whatsapp-btn:hover { background: #128C7E; transform: translateY(-2px); }
+  .map-container {
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid rgba(201,148,58,0.2);
+  }
+  .map-container iframe { width: 100%; height: 350px; display: block; border: none; filter: saturate(0.7) brightness(0.85); }
+  .map-caption {
+    background: rgba(255,255,255,0.04);
+    padding: 0.75rem 1rem;
+    border-top: 1px solid rgba(201,148,58,0.15);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .map-caption span { font-size: 0.75rem; color: rgba(255,255,255,0.5); }
+  .map-caption strong { color: var(--gold-light); font-size: 0.8rem; }
+  .hours-grid {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+  }
+  .hours-pill {
+    background: rgba(201,148,58,0.1);
+    border: 1px solid rgba(201,148,58,0.2);
+    border-radius: 20px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.65);
+  }
+  .hours-pill span { color: var(--gold-light); font-weight: 600; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: #100502;
+    border-top: 1px solid rgba(201,148,58,0.15);
+    padding: 3rem 2rem 1.5rem;
+  }
+  .footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(201,148,58,0.1);
+  }
+  .footer-brand-name {
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem;
+    color: var(--gold-light);
+    margin-bottom: 0.3rem;
+  }
+  .footer-brand-name span { color: var(--saffron); }
+  .footer-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    color: rgba(255,255,255,0.35);
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+  }
+  .footer-social { display: flex; gap: 0.75rem; }
+  .social-btn {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,148,58,0.25);
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .social-btn:hover { border-color: var(--gold); color: var(--gold-light); }
+  .footer-col h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.15rem;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 0.5rem; }
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.45);
+    text-decoration: none;
+    font-size: 0.82rem;
+    transition: color 0.2s;
+  }
+  .footer-col ul li a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    max-width: 1100px;
+    margin: 1.5rem auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .footer-bottom p { font-size: 0.72rem; color: rgba(255,255,255,0.25); }
+
+  /* ─── FLOATING WHATSAPP ─── */
+  .float-whatsapp {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 200;
+    background: #25D366;
+    color: #fff;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    animation: pulse 3s infinite;
+  }
+  .float-whatsapp:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+  @keyframes pulse {
+    0%,100%{ box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+    50%{ box-shadow: 0 4px 35px rgba(37,211,102,0.7); }
+  }
+
+  /* ─── SCROLL ANIMATIONS ─── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal-left.visible { opacity: 1; transform: translateX(0); }
+  .reveal-right {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .collections-grid.featured-layout { grid-template-columns: 1fr; }
+    .collections-grid.featured-layout .collection-card:first-child { grid-row: auto; }
+    .collections-grid.featured-layout .collection-card:first-child .card-visual { height: 280px; }
+    .offers-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 1; }
+    .gallery-item:nth-child(4) { grid-column: span 1; }
+    nav { padding: 1rem 1.5rem; }
+    section { padding: 4rem 1.5rem; }
+  }
+
+  @media (max-width: 560px) {
+    .collections-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
+    .gallery-item { height: 180px; }
+    .gallery-item:nth-child(1) { grid-column: span 1; }
+    .gallery-item:nth-child(4) { grid-column: span 1; }
+    .about-stats { justify-content: center; }
+    .hero-btns { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/918927516530" target="_blank" class="float-whatsapp" title="Chat on WhatsApp">💬</a>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#hero" class="nav-logo">Panjabi <span>Mahol</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#offers">Offers</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact" class="nav-cta">Visit Us</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" style="display:none;position:fixed;top:60px;left:0;right:0;background:rgba(26,10,5,0.97);z-index:99;padding:2rem;border-bottom:1px solid rgba(201,148,58,0.2);">
+  <ul style="list-style:none;display:flex;flex-direction:column;gap:1.2rem;">
+    <li><a href="#about" onclick="toggleMenu()" style="color:var(--cream2);text-decoration:none;font-size:0.9rem;letter-spacing:0.1rem;text-transform:uppercase;">About</a></li>
+    <li><a href="#collections" onclick="toggleMenu()" style="color:var(--cream2);text-decoration:none;font-size:0.9rem;letter-spacing:0.1rem;text-transform:uppercase;">Collections</a></li>
+    <li><a href="#offers" onclick="toggleMenu()" style="color:var(--cream2);text-decoration:none;font-size:0.9rem;letter-spacing:0.1rem;text-transform:uppercase;">Offers</a></li>
+    <li><a href="#gallery" onclick="toggleMenu()" style="color:var(--cream2);text-decoration:none;font-size:0.9rem;letter-spacing:0.1rem;text-transform:uppercase;">Gallery</a></li>
+    <li><a href="#contact" onclick="toggleMenu()" style="color:var(--saffron);text-decoration:none;font-size:0.9rem;letter-spacing:0.1rem;text-transform:uppercase;font-weight:700;">Visit Us</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-content">
+    <p class="hero-tag">✦ Premium Ethnic Wear ✦ Amta, Howrah ✦</p>
+    <h1 class="hero-title">
+      Panjabi Mahol
+      <span>Where Tradition Meets Style</span>
+    </h1>
+    <p class="hero-sub">Exclusive Punjabi Kurtas &amp; Traditional Wear — Style Meets Affordability</p>
+    <div class="hero-btns">
+      <a href="#collections" class="btn-primary">Explore Collections</a>
+      <a href="#contact" class="btn-outline">Find Our Store</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span class="marquee-item">Premium Punjabi Kurtas</span>
+    <span class="marquee-item">Raw Silk Collections</span>
+    <span class="marquee-item">Festival Specials</span>
+    <span class="marquee-item">Wedding Wear</span>
+    <span class="marquee-item">Designer Editions</span>
+    <span class="marquee-item">Daily Wear</span>
+    <span class="marquee-item">Puja Collections</span>
+    <span class="marquee-item">Eid Specials</span>
+    <!-- repeat for seamless loop -->
+    <span class="marquee-item">Premium Punjabi Kurtas</span>
+    <span class="marquee-item">Raw Silk Collections</span>
+    <span class="marquee-item">Festival Specials</span>
+    <span class="marquee-item">Wedding Wear</span>
+    <span class="marquee-item">Designer Editions</span>
+    <span class="marquee-item">Daily Wear</span>
+    <span class="marquee-item">Puja Collections</span>
+    <span class="marquee-item">Eid Specials</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-img-box">
+          <div class="about-big-text">পাঞ্জাবি<br>মহল</div>
+          <div class="about-icon-row">
+            <div class="about-icon">👘</div>
+            <div class="about-icon">🪡</div>
+            <div class="about-icon">✨</div>
+          </div>
+          <div class="about-badge">
+            <span>Amta</span>
+            <small>#1<br>Store</small>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <p class="section-label">Our Story</p>
+        <h2>Crafting Heritage,<br>One Kurta at a Time</h2>
+        <p>Panjabi Mahol was born from a simple belief — that every man deserves to wear premium ethnic wear without compromising on his budget. We bring the finest Punjabi kurtas and traditional wear to the heart of Amta, Howrah.</p>
+        <p>From the softest cotton daily-wear to luxurious raw silk festival pieces, every garment at Panjabi Mahol is handpicked for its quality, cut, and character. We celebrate the richness of South Asian textile culture with collections for every occasion.</p>
+        <p>Whether it's a quiet family puja, a grand wedding, or Eid celebrations — we have your perfect look ready.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-num">500+</div>
+            <div class="stat-label">Designs</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">7</div>
+            <div class="stat-label">Days Open</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section id="collections">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Our Collections</p>
+      <h2 class="section-title">Curated for Every Occasion</h2>
+      <p class="section-sub">From everyday elegance to festival grandeur</p>
+    </div>
+    <div class="ornament reveal">❖ ✦ ❖</div>
+    <br>
+    <div class="collections-grid featured-layout">
+      <!-- Featured Card -->
+      <div class="collection-card reveal-left">
+        <div class="card-visual">
+          <div class="card-bg silk-theme">
+            <div class="card-pattern"></div>
+            <div class="card-icon">🥻</div>
+          </div>
+          <div class="card-overlay"></div>
+          <div class="card-info">
+            <div class="card-tag">✦ Signature Line</div>
+            <div class="card-title">Raw Silk &amp; Premium Collection</div>
+            <div class="card-desc">Our most luxurious kurtas crafted from pure raw silk — rich drape, natural sheen, extraordinary feel. Perfect for weddings and special occasions.</div>
+          </div>
+        </div>
+      </div>
+      <!-- Right cards -->
+      <div class="collection-card reveal-right">
+        <div class="card-visual">
+          <div class="card-bg saffron-theme">
+            <div class="card-pattern"></div>
+            <div class="card-icon">🧡</div>
+          </div>
+          <div class="card-overlay"></div>
+          <div class="card-info">
+            <div class="card-tag">Most Popular</div>
+            <div class="card-title">Daily Wear Kurtas</div>
+            <div class="card-desc">Comfortable cotton kurtas for every day — crisp, breathable, stylish.</div>
+          </div>
+        </div>
+      </div>
+      <div class="collection-card reveal-right" style="transition-delay:0.1s">
+        <div class="card-visual">
+          <div class="card-bg gold-theme">
+            <div class="card-pattern"></div>
+            <div class="card-icon">✨</div>
+          </div>
+          <div class="card-overlay"></div>
+          <div class="card-info">
+            <div class="card-tag">Festival Special</div>
+            <div class="card-title">Designer &amp; Exclusive Editions</div>
+            <div class="card-desc">Limited edition designer pieces with embroidery and premium detailing.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Second row of cards -->
+    <div class="collections-grid" style="margin-top:1.5rem;">
+      <div class="collection-card reveal" style="transition-delay:0.0s">
+        <div class="card-visual">
+          <div class="card-bg royal-theme">
+            <div class="card-pattern"></div>
+            <div class="card-icon">💙</div>
+          </div>
+          <div class="card-overlay"></div>
+          <div class="card-info">
+            <div class="card-tag">Wedding Season</div>
+            <div class="card-title">Wedding &amp; Sherwani</div>
+            <div class="card-desc">Regal looks for the groom and his entourage — tailored to impress.</div>
+          </div>
+        </div>
+      </div>
+      <div class="collection-card reveal" style="transition-delay:0.15s">
+        <div class="card-visual">
+          <div class="card-bg green-theme">
+            <div class="card-pattern"></div>
+            <div class="card-icon">🌿</div>
+          </div>
+          <div class="card-overlay"></div>
+          <div class="card-info">
+            <div class="card-tag">Puja &amp; Eid</div>
+            <div class="card-title">Festival Collections</div>
+            <div class="card-desc">Vibrant festive wear for Durga Puja, Eid, Diwali — celebrate in style.</div>
+          </div>
+        </div>
+      </div>
+      <div class="collection-card reveal" style="transition-delay:0.3s">
+        <div class="card-visual">
+          <div class="card-bg saffron-theme" style="background: linear-gradient(135deg, #5A3A0A, #9A6A1A);">
+            <div class="card-pattern"></div>
+            <div class="card-icon">🪡</div>
+          </div>
+          <div class="card-overlay"></div>
+          <div class="card-info">
+            <div class="card-tag">New Arrivals</div>
+            <div class="card-title">Latest Designs 2025</div>
+            <div class="card-desc">Fresh styles just landed — modern cuts with traditional soul.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+      <a href="https://wa.me/918927516530?text=Hello! I'd like to know about your latest kurta collections." target="_blank" class="btn-primary">Enquire via WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section id="offers">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Deals &amp; Occasions</p>
+      <h2 class="section-title">Special Offers</h2>
+      <p class="section-sub">Celebrate every season with our exclusive deals</p>
+    </div>
+    <div class="offers-grid">
+      <div class="offer-card reveal" style="transition-delay:0s">
+        <div class="offer-emoji">🪔</div>
+        <div class="offer-title">Durga Puja Special</div>
+        <div class="offer-desc">Festive kurtas and ethnic wear collections exclusively for Puja season — celebrate with style.</div>
+        <div class="offer-badge">Season Collection</div>
+      </div>
+      <div class="offer-card reveal" style="transition-delay:0.15s">
+        <div class="offer-emoji">🌙</div>
+        <div class="offer-title">Eid Mubarak Offers</div>
+        <div class="offer-desc">Premium sherwanis and embroidered kurtas for Eid celebrations — look your finest.</div>
+        <div class="offer-badge">Festival Special</div>
+      </div>
+      <div class="offer-card reveal" style="transition-delay:0.3s">
+        <div class="offer-emoji">💍</div>
+        <div class="offer-title">Wedding Season</div>
+        <div class="offer-desc">Exclusive wedding collections for grooms &amp; guests — bulk orders welcome with special pricing.</div>
+        <div class="offer-badge">Group Discount</div>
+      </div>
+      <div class="offer-card reveal" style="transition-delay:0.1s">
+        <div class="offer-emoji">🎁</div>
+        <div class="offer-title">New Arrival Deals</div>
+        <div class="offer-desc">Be the first to grab new designs as they arrive in store — follow us on Instagram for updates.</div>
+        <div class="offer-badge">First Come</div>
+      </div>
+      <div class="offer-card reveal" style="transition-delay:0.2s">
+        <div class="offer-emoji">🛍️</div>
+        <div class="offer-title">Bulk Purchase</div>
+        <div class="offer-desc">Buying for family, office events or ceremonies? Special pricing on bulk purchases available.</div>
+        <div class="offer-badge">Ask Us</div>
+      </div>
+      <div class="offer-card reveal" style="transition-delay:0.35s">
+        <div class="offer-emoji">📱</div>
+        <div class="offer-title">WhatsApp Orders</div>
+        <div class="offer-desc">Order from the comfort of your home — chat with us on WhatsApp and get your kurta delivered.</div>
+        <div class="offer-badge">Easy Delivery</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">Visual Stories</p>
+      <h2 class="section-title">Gallery</h2>
+      <p class="section-sub">A glimpse into the world of Panjabi Mahol</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">
+        <div class="gallery-cell" style="background:linear-gradient(135deg,#4A1A3A,#7A2D5A);">
+          <span>🥻</span>
+          <div class="gallery-overlay"><div class="gallery-overlay-icon">🔍</div></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-cell" style="background:linear-gradient(135deg,#8B3A0A,#C85E1A);">
+          <span>👘</span>
+          <div class="gallery-overlay"><div class="gallery-overlay-icon">🔍</div></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-cell" style="background:linear-gradient(135deg,#1A2B5A,#2D4A8A);">
+          <span>✨</span>
+          <div class="gallery-overlay"><div class="gallery-overlay-icon">🔍</div></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-cell" style="background:linear-gradient(135deg,#4A3800,#8A6800);">
+          <span>🪡</span>
+          <div class="gallery-overlay"><div class="gallery-overlay-icon">🔍</div></div>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-cell" style="background:linear-gradient(135deg,#0A3A1A,#1A6A2A);">
+          <span>🌿</span>
+          <div class="gallery-overlay"><div class="gallery-overlay-icon">🔍</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="insta-banner reveal">
+      <p>Follow us for daily new arrivals and customer looks <strong>@panjabi_mahol2025</strong></p>
+      <a href="https://instagram.com/panjabi_mahol2025" target="_blank" class="insta-link">📸 Follow on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label" style="color:var(--saffron)">Find Us</p>
+      <h2 class="section-title" style="color:var(--gold-light)">Visit Our Store</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.4)">We'd love to welcome you in person</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <h2>Get In Touch</h2>
+        <p>Step into Panjabi Mahol and experience our full collection in person. Our friendly staff will help you find the perfect kurta for any occasion. Call, WhatsApp, or simply drop by!</p>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div class="contact-detail-text">
+            <label>Address</label>
+            <span>Howrah Amta Road, Bankul<br>Near Guzarpur Boropol / Star 99 Bazar<br>Amta, Howrah, WB 711404</span>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div class="contact-detail-text">
+            <label>Phone / WhatsApp</label>
+            <a href="tel:+918927516530">+91 89275 16530</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-detail-text">
+            <label>Store Hours</label>
+            <span>Monday – Sunday</span>
+            <div class="hours-grid">
+              <div class="hours-pill"><span>Open:</span> 9:00 AM – 9:30 PM</div>
+              <div class="hours-pill"><span>7</span> Days a Week</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-icon">🚚</div>
+          <div class="contact-detail-text">
+            <label>Delivery</label>
+            <span>Amta, Howrah &amp; across West Bengal<br>Online orders via WhatsApp</span>
+          </div>
+        </div>
+
+        <a href="https://wa.me/918927516530?text=Hello! I'd like to enquire about your kurta collection." target="_blank" class="whatsapp-btn">
+          💬 Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="reveal-right">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.1!2d87.94!3d22.57!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sAmta%2C+Howrah%2C+West+Bengal!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Panjabi Mahol Location">
+          </iframe>
+          <div class="map-caption">
+            <span>📍</span>
+            <div>
+              <strong>Panjabi Mahol</strong><br>
+              <span>Bankul, Amta, Howrah – WB 711404</span>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:1rem;background:rgba(255,255,255,0.04);border:1px solid rgba(201,148,58,0.15);border-radius:4px;padding:1.2rem;">
+          <p style="font-size:0.75rem;letter-spacing:0.1rem;text-transform:uppercase;color:var(--gold);margin-bottom:0.75rem;">Payment Options</p>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+            <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:0.3rem 0.8rem;border-radius:3px;font-size:0.75rem;color:rgba(255,255,255,0.6);">📱 UPI</span>
+            <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:0.3rem 0.8rem;border-radius:3px;font-size:0.75rem;color:rgba(255,255,255,0.6);">🏦 Bank Transfer</span>
+            <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:0.3rem 0.8rem;border-radius:3px;font-size:0.75rem;color:rgba(255,255,255,0.6);">💵 Cash</span>
+            <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:0.3rem 0.8rem;border-radius:3px;font-size:0.75rem;color:rgba(255,255,255,0.6);">📦 COD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Panjabi <span>Mahol</span></div>
+      <p class="footer-tagline">Exclusive Punjabi Kurtas &amp; Traditional Wear<br>Style Meets Affordability in Amta</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/panjabi_mahol2025" target="_blank" class="social-btn" title="Instagram">📸</a>
+        <a href="https://wa.me/918927516530" target="_blank" class="social-btn" title="WhatsApp">💬</a>
+        <a href="tel:+918927516530" class="social-btn" title="Call">📞</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Collections</h4>
+      <ul>
+        <li><a href="#collections">Daily Wear Kurtas</a></li>
+        <li><a href="#collections">Raw Silk Premium</a></li>
+        <li><a href="#collections">Designer Editions</a></li>
+        <li><a href="#collections">Wedding Wear</a></li>
+        <li><a href="#collections">Festival Specials</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Panjabi Mahol, Amta, Howrah, West Bengal 711404</p>
+    <p>Crafted with ❤️ for the people of Amta</p>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll effect
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  });
+
+  // Mobile menu
+  function toggleMenu() {
+    const m = document.getElementById('mobileMenu');
+    m.style.display = m.style.display === 'none' ? 'block' : 'none';
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, (entry.target.dataset.delay || 0) * 1000);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  reveals.forEach(el => observer.observe(el));
+
+  // Stagger children within grids
+  document.querySelectorAll('.offers-grid, .collections-grid').forEach(grid => {
+    [...grid.children].forEach((child, i) => {
+      child.style.transitionDelay = `${i * 0.1}s`;
+    });
+  });
+</script>
+</body>
+</html>
